@@ -1,0 +1,107 @@
+{
+  "timestamp_utc": "2026-06-22T21:40:13.735795+00:00",
+  "dataset": {
+    "total_samples": 2400,
+    "classes": [
+      "Backdoor",
+      "DDoS_TCP_SYN",
+      "DDoS_UDP",
+      "MITM_ARP_Spoofing",
+      "Normal",
+      "Port_Scanning"
+    ],
+    "injected_mislabel_fraction": 0.12,
+    "injected_anomalous_fraction": 0.04,
+    "actually_wrong_labels": 288
+  },
+  "validation_step_202_203": {
+    "status_counts": {
+      "VALID": 2017,
+      "CORRECTED": 287,
+      "QUARANTINED": 96
+    },
+    "mislabeled_caught": 287,
+    "mislabel_detection_rate_pct": 99.65
+  },
+  "best_model_on_validated_data": {
+    "model": "RandomForest",
+    "metrics": {
+      "name": "RandomForest",
+      "accuracy": 1.0,
+      "precision_macro": 1.0,
+      "recall_macro": 1.0,
+      "f1_macro": 1.0
+    }
+  },
+  "best_model_on_raw_unvalidated_data": {
+    "model": "RandomForest",
+    "metrics": {
+      "name": "RandomForest",
+      "accuracy": 0.8766666666666667,
+      "precision_macro": 0.8790054227382251,
+      "recall_macro": 0.8768886407166575,
+      "f1_macro": 0.8769337167318332
+    }
+  },
+  "all_models_validated_data": [
+    {
+      "name": "DecisionTree",
+      "accuracy": 0.9930555555555556,
+      "precision_macro": 0.9930551787544463,
+      "recall_macro": 0.9930730768071382,
+      "f1_macro": 0.9930552714904706
+    },
+    {
+      "name": "RandomForest",
+      "accuracy": 1.0,
+      "precision_macro": 1.0,
+      "recall_macro": 1.0,
+      "f1_macro": 1.0
+    },
+    {
+      "name": "LogisticRegression",
+      "accuracy": 0.984375,
+      "precision_macro": 0.9846906565656566,
+      "recall_macro": 0.9844100425031651,
+      "f1_macro": 0.9844897376536667
+    },
+    {
+      "name": "XGBoost",
+      "accuracy": 1.0,
+      "precision_macro": 1.0,
+      "recall_macro": 1.0,
+      "f1_macro": 1.0
+    }
+  ],
+  "all_models_raw_data": [
+    {
+      "name": "DecisionTree",
+      "accuracy": 0.7833333333333333,
+      "precision_macro": 0.7894356753383122,
+      "recall_macro": 0.7838185534093994,
+      "f1_macro": 0.7830392243190092
+    },
+    {
+      "name": "RandomForest",
+      "accuracy": 0.8766666666666667,
+      "precision_macro": 0.8790054227382251,
+      "recall_macro": 0.8768886407166575,
+      "f1_macro": 0.8769337167318332
+    },
+    {
+      "name": "LogisticRegression",
+      "accuracy": 0.8483333333333334,
+      "precision_macro": 0.851306883339463,
+      "recall_macro": 0.8484837010218426,
+      "f1_macro": 0.8488541684517982
+    },
+    {
+      "name": "XGBoost",
+      "accuracy": 0.8716666666666667,
+      "precision_macro": 0.873206482488489,
+      "recall_macro": 0.8719038579440799,
+      "f1_macro": 0.871883604939315
+    }
+  ],
+  "f1_macro_improvement_validated_vs_raw": 0.1231
+}
